@@ -1,4 +1,4 @@
-# Modeling the Molecular Interplay Between Developmental Diapause, Cellular Stress, and Aging
+## Modeling the Molecular Interplay Between Developmental Diapause, Cellular Stress, and Aging
 
 ### A simulation-based computational biology project exploring hypothetical relationships between developmental dormancy, cellular stress responses, and aging-associated molecular patterns.
 
@@ -137,14 +137,6 @@ Potential extensions include:
 
 It is an independent computational exploration using synthetic data and does not reproduce or claim to validate findings from any research laboratory.
 
-## Author
 
-**Maham Taqi**
-
-Biological Sciences | Molecular Biology and Genetics | Computational Biology | Bioinformatics
-
-Interested in integrating molecular biology, computational modeling, and machine learning to investigate complex biological processes.
-
----
 
 *This project is an exploratory computational model intended for educational and hypothesis-generating purposes. Its simulated results should not be interpreted as experimental biological evidence.*
